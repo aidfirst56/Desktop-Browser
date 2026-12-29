@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>متصفح سطح المكتب</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-theme="light">
+    <header class="titlebar">
+      <div class="tab-strip" id="tab-strip"></div>
+      <div class="window-controls">
+        <button id="btn-min" title="تصغير">—</button>
+        <button id="btn-max" title="تكبير">□</button>
+        <button id="btn-close" class="danger" title="إغلاق">×</button>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <button id="btn-back" title="رجوع">→</button>
+      <button id="btn-forward" title="تقدم">←</button>
+      <button id="btn-reload" title="إعادة تحميل">↻</button>
+      <input id="omnibox" type="text" placeholder="ابحث عبر DuckDuckGo أو أدخل عنوان الموقع..." />
+      <button id="btn-go">انتقال</button>
+    </div>
+
+    <main class="viewport">
+      <webview id="webview" src="https://duckduckgo.com" allowpopups></webview>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

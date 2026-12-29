@@ -1,0 +1,24 @@
+{
+  "browserName": "متصفح سطح المكتب",
+  "theme": "light",
+  "accentColor": "#0F6CBD",
+  "tabLayout": "horizontal",
+  "showBookmarksBar": true,
+  "micaBlur": 75,
+  "zoomPercent": 100,
+  "searchEngine": "duckduckgo",
+  "searchQueryUrl": "https://duckduckgo.com/?q=",
+  "homeUrl": "browser://newtab",
+  "privacy": {
+    "adBlockerEnabled": true,
+    "privacyLevel": "standard",
+    "blockThirdPartyCookies": true,
+    "httpsOnly": true,
+    "doNotTrack": true
+  },
+  "performance": {
+    "memorySaver": true,
+    "hardwareAcceleration": true,
+    "smoothScrolling": true
+  }
+}

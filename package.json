@@ -1,0 +1,17 @@
+{
+  "name": "desktop-chromium-browser",
+  "productName": "متصفح سطح المكتب",
+  "version": "1.0.0",
+  "description": "متصفح إنترنت لنظام ويندوز مبني على نواة كروميوم (Electron) مع دعم Mica وتخصيص كامل.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}

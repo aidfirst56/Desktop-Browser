@@ -1,0 +1,20 @@
+appId: com.desktopbrowser.chromium
+productName: "متصفح سطح المكتب"
+directories:
+  output: dist
+files:
+  - main.js
+  - preload.js
+  - renderer/**/*
+  - config/**/*
+win:
+  target:
+    - nsis
+    - portable
+  artifactName: "DesktopBrowser-Setup-${version}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  language: "1025"
